@@ -15,7 +15,7 @@ export default function About() {
         >
           <div className="aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl relative border-4 border-slate-50">
             <img 
-              src="/doctor-office.png" 
+              src="/doctor.png" 
               alt="Dr. Chander Bafna" 
               className="w-full h-full object-cover"
             />
@@ -62,6 +62,25 @@ export default function About() {
           <p className="text-slate-600 leading-relaxed">
             Whether you're struggling with newly diagnosed diabetes, managing chronic conditions, or just feeling uncertain about your symptoms, taking the first step can be daunting. Dr. Bafna is here to listen, support, and guide you towards a healthier, stress-free life.
           </p>
+
+          <div className="grid gap-4 sm:grid-cols-2 mt-10">
+            <div className="rounded-3xl bg-slate-50 border border-slate-200 p-6 shadow-sm">
+              <p className="text-xs uppercase tracking-[0.25em] text-teal-600 font-semibold mb-3">Founder's Note</p>
+              <p className="text-sm text-slate-600">Dr. Bafna blends modern diabetic care with a warm, patient-first practice that feels like family.</p>
+            </div>
+            <div className="rounded-3xl bg-slate-50 border border-slate-200 p-6 shadow-sm">
+              <p className="text-xs uppercase tracking-[0.25em] text-teal-600 font-semibold mb-3">Clinic Highlights</p>
+              <p className="text-sm text-slate-600">Expertise in diabetes, lipid disorders, and preventive wellness, with a focus on long-term results.</p>
+            </div>
+            <div className="rounded-3xl bg-slate-50 border border-slate-200 p-6 shadow-sm">
+              <p className="text-xs uppercase tracking-[0.25em] text-teal-600 font-semibold mb-3">Patient Promise</p>
+              <p className="text-sm text-slate-600">Clear communication, quick follow-up, and treatment plans designed around your life.</p>
+            </div>
+            <div className="rounded-3xl bg-slate-50 border border-slate-200 p-6 shadow-sm">
+              <p className="text-xs uppercase tracking-[0.25em] text-teal-600 font-semibold mb-3">Interesting Fact</p>
+              <p className="text-sm text-slate-600">Dr. Bafna uses digital charts and in-clinic coaching to make every visit calm, confident, and helpful.</p>
+            </div>
+          </div>
           
           <div className="pt-6">
             <a href="#contact" className="inline-flex items-center justify-center space-x-2 bg-slate-900 hover:bg-slate-800 text-white px-8 py-4 rounded-xl font-semibold transition-all shadow-lg hover:-translate-y-1">

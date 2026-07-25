@@ -61,6 +61,21 @@ export default function Hero() {
               <span>Create ABHA Card</span>
             </a>
           </motion.div>
+
+          <motion.div variants={itemVariants} className="grid gap-4 sm:grid-cols-3 mt-6">
+            <div className="rounded-3xl bg-white/90 border border-slate-200 p-5 shadow-sm transition-transform duration-300 hover:-translate-y-1">
+              <p className="text-xs uppercase tracking-[0.25em] text-teal-600 font-semibold mb-2">Precision Care</p>
+              <p className="text-sm text-slate-600">Customized diabetes plans built around your lifestyle.</p>
+            </div>
+            <div className="rounded-3xl bg-white/90 border border-slate-200 p-5 shadow-sm transition-transform duration-300 hover:-translate-y-1">
+              <p className="text-xs uppercase tracking-[0.25em] text-teal-600 font-semibold mb-2">Digital Monitoring</p>
+              <p className="text-sm text-slate-600">Modern tools for fast, seamless follow-up and support.</p>
+            </div>
+            <div className="rounded-3xl bg-white/90 border border-slate-200 p-5 shadow-sm transition-transform duration-300 hover:-translate-y-1">
+              <p className="text-xs uppercase tracking-[0.25em] text-teal-600 font-semibold mb-2">Compassion First</p>
+              <p className="text-sm text-slate-600">A caring approach that makes every patient feel heard.</p>
+            </div>
+          </motion.div>
           
           <motion.div variants={itemVariants} className="pt-8 flex items-center space-x-8 border-t border-slate-200/60">
             <div className="flex items-center space-x-3">
@@ -89,7 +104,7 @@ export default function Hero() {
         >
            <div className="relative w-full max-w-md aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-4 border-white transform hover:scale-[1.02] transition-transform duration-500">
              <img 
-               src="/doctor.png" 
+               src="/hero.png" 
                alt="Dr. Chander Bafna" 
                className="w-full h-full object-cover object-top"
              />
@@ -105,7 +120,7 @@ export default function Hero() {
           {/* Small portrait linking to About section (place image in public/doctor-office.png) */}
           <div className="absolute -bottom-6 left-6">
             <a href="#about" aria-label="About Dr. Chander Bafna">
-              <img src="/doctor-office.png" alt="Dr. Chander Bafna" className="w-20 h-20 rounded-full border-4 border-white object-cover shadow-lg" />
+              <img src="/1612614572941_ProfilePic_dr-chander-bafna-bus-stand-durg-migraine-therapy-doctors.jpg" alt="Dr. Chander Bafna" className="w-20 h-20 rounded-full border-4 border-white object-cover shadow-lg" />
             </a>
           </div>
            
