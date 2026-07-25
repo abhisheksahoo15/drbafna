@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { MapPin, Phone, Mail, Clock, Send } from 'lucide-react';
+import { MapPin, Clock, Send } from 'lucide-react';
 
 export default function Contact() {
   const containerVariants = {
